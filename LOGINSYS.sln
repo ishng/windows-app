@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LOGINSYS", "LOGINSYS\LOGINSYS.csproj", "{0CA441CA-F689-4058-8DAE-34CD6A63FF5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CA441CA-F689-4058-8DAE-34CD6A63FF5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CA441CA-F689-4058-8DAE-34CD6A63FF5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CA441CA-F689-4058-8DAE-34CD6A63FF5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CA441CA-F689-4058-8DAE-34CD6A63FF5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FBEF099D-3480-4584-B67B-A5E57F1172A4}
+	EndGlobalSection
+EndGlobal
